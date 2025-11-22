@@ -10,6 +10,7 @@ int main(){
     initscr();
     cbreak();
     noecho();
+    curs_set(0);
     
     Point p;
     point_init(p);
@@ -20,11 +21,11 @@ int main(){
     bool running = true;
 
     while(running){
+        map_print(m);
         char c = getch();
         point_movement(p,&c);
         map_update(m,p);
-        map_print(m);
-        system("clear");
+        clear();
         refresh();
     }
 

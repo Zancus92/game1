@@ -1,3 +1,7 @@
+TO PATCH:{
+	-unworking map print after few moves
+}
+
 TO ADD:{
 	-Random obstacles
 	-Dynamic map (point running to the left)
